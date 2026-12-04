@@ -1,0 +1,160 @@
+{
+  "currency": "PKR",
+  "labor_benchmarks": {
+    "plumbing": {
+      "visit_inspection_fee": 500,
+      "ppr_pipe_leak_repair": { "min": 800, "max": 1800, "unit": "job" },
+      "mixer_tap_replacement": { "min": 600, "max": 1200, "unit": "job" },
+      "motor_bore_check": { "min": 1000, "max": 2500, "unit": "job" },
+      "flush_tank_repair": { "min": 600, "max": 1200, "unit": "job" }
+    },
+    "electrical": {
+      "visit_inspection_fee": 500,
+      "db_breaker_replacement": { "min": 800, "max": 2000, "unit": "job" },
+      "switchboard_rewiring": { "min": 700, "max": 1500, "unit": "point" },
+      "ups_inverter_fault": { "min": 1200, "max": 3000, "unit": "job" },
+      "short_circuit_tracing": { "min": 1000, "max": 2500, "unit": "job" }
+    },
+    "carpentry": {
+      "visit_inspection_fee": 500,
+      "door_hinge_alignment": { "min": 600, "max": 1400, "unit": "door" },
+      "door_lock_replacement": { "min": 800, "max": 1600, "unit": "lock" },
+      "termite_frame_patch": { "min": 1500, "max": 3500, "unit": "frame" },
+      "cabinet_drawer_channel": { "min": 700, "max": 1500, "unit": "drawer" }
+    },
+    "ac_appliance": {
+      "visit_inspection_fee": 700,
+      "ac_general_service": { "min": 1500, "max": 2500, "unit": "unit" },
+      "ac_capacitor_replacement": { "min": 1000, "max": 2200, "unit": "job" },
+      "gas_refill_r32_r410a": { "min": 3500, "max": 6500, "unit": "full_charge" }
+    }
+  },
+  "hardware_items": [
+    {
+      "name": "Popular PPR Pipe 25mm (3m length)",
+      "aliases": ["ppr pipe", "popular pipe", "25mm pipe", "ppr 3/4"],
+      "trade": "plumbing",
+      "brand": "Popular / Turkplast",
+      "market_min_pkr": 420,
+      "market_max_pkr": 580,
+      "unit": "length"
+    },
+    {
+      "name": "PPR Elbow / Tee / Socket 25mm",
+      "aliases": ["ppr elbow", "ppr tee", "ppr socket", "pipe joint", "elbow"],
+      "trade": "plumbing",
+      "brand": "Popular / Dadex",
+      "market_min_pkr": 60,
+      "market_max_pkr": 130,
+      "unit": "piece"
+    },
+    {
+      "name": "Master / Faisal Brass Gate Valve 3/4\"",
+      "aliases": ["gate valve", "brass valve", "main valve", "stop cock"],
+      "trade": "plumbing",
+      "brand": "Master / Faisal",
+      "market_min_pkr": 650,
+      "market_max_pkr": 1100,
+      "unit": "piece"
+    },
+    {
+      "name": "Teflon Tape + PVC Solution",
+      "aliases": ["teflon", "pvc solution", "solution", "thread tape"],
+      "trade": "plumbing",
+      "brand": "Local / Samad",
+      "market_min_pkr": 120,
+      "market_max_pkr": 280,
+      "unit": "set"
+    },
+    {
+      "name": "Schneider / Clipsal 32A Single-Pole MCB Breaker",
+      "aliases": ["mcb", "breaker", "32a breaker", "db breaker", "schneider", "clipsal"],
+      "trade": "electrical",
+      "brand": "Schneider / Clipsal",
+      "market_min_pkr": 950,
+      "market_max_pkr": 1550,
+      "unit": "piece"
+    },
+    {
+      "name": "China / Hero 32A MCB Breaker",
+      "aliases": ["china breaker", "hero breaker", "local breaker"],
+      "trade": "electrical",
+      "brand": "Hero / Local",
+      "market_min_pkr": 350,
+      "market_max_pkr": 600,
+      "unit": "piece"
+    },
+    {
+      "name": "Pakistan Cables 7/29 Copper Wire (per meter)",
+      "aliases": ["7/29 wire", "pakistan cables", "copper wire", "7/29", "tar"],
+      "trade": "electrical",
+      "brand": "Pakistan Cables / GM",
+      "market_min_pkr": 180,
+      "market_max_pkr": 260,
+      "unit": "meter"
+    },
+    {
+      "name": "Pakistan Cables 3/29 Copper Wire (per meter)",
+      "aliases": ["3/29 wire", "3/29", "light wire"],
+      "trade": "electrical",
+      "brand": "Pakistan Cables / GM",
+      "market_min_pkr": 95,
+      "market_max_pkr": 145,
+      "unit": "meter"
+    },
+    {
+      "name": "Clipsal / Osaka 2-Pin / 3-Pin Power Socket",
+      "aliases": ["power socket", "switch socket", "osaka", "wall socket"],
+      "trade": "electrical",
+      "brand": "Clipsal / Osaka",
+      "market_min_pkr": 280,
+      "market_max_pkr": 550,
+      "unit": "piece"
+    },
+    {
+      "name": "PVC Insulation Tape (3M / Local)",
+      "aliases": ["insulation tape", "bijli tape", "black tape"],
+      "trade": "electrical",
+      "brand": "3M / Local",
+      "market_min_pkr": 60,
+      "market_max_pkr": 150,
+      "unit": "roll"
+    },
+    {
+      "name": "Heavy-Duty SS Door Hinges (Pair, 4-inch)",
+      "aliases": ["door hinge", "kabza", "hinges", "ss hinge"],
+      "trade": "carpentry",
+      "brand": "Local SS",
+      "market_min_pkr": 350,
+      "market_max_pkr": 650,
+      "unit": "pair"
+    },
+    {
+      "name": "Anti-Termite Chemical Treatment (1 Liter)",
+      "aliases": ["termite", "deemak", "termite spray", "bifenthrin"],
+      "trade": "carpentry",
+      "brand": "FMC / Agenda",
+      "market_min_pkr": 900,
+      "market_max_pkr": 1600,
+      "unit": "liter"
+    },
+    {
+      "name": "Yale / Local Cylindrical Door Lock",
+      "aliases": ["door lock", "handle lock", "tala"],
+      "trade": "carpentry",
+      "brand": "Local / Yale",
+      "market_min_pkr": 1400,
+      "market_max_pkr": 2800,
+      "unit": "piece"
+    },
+    {
+      "name": "AC Running Capacitor 45uF",
+      "aliases": ["capacitor", "45uf", "ac capacitor"],
+      "trade": "ac_appliance",
+      "brand": "Tibbo / Ducab",
+      "market_min_pkr": 550,
+      "market_max_pkr": 950,
+      "unit": "piece"
+    }
+  ]
+}

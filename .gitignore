@@ -1,0 +1,15 @@
+# Secrets & local env
+.env
+backend/.env
+*.db
+
+# Python virtualenv & cache
+backend/.venv/
+__pycache__/
+*.pyc
+
+# Flutter build outputs & local releases
+app/build/
+app/.dart_tool/
+releases/
+ustaad-ai-clean/
